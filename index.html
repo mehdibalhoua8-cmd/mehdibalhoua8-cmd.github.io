@@ -1,240 +1,132 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b302b">
-  <meta name="description" content="Écoutez les radios marocaines et amazighes en direct et retrouvez des récitations du Coran avec Sawt Maroc FM, disponible sur Android.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sawt Maroc FM — Les radios du Maroc en direct">
-  <meta property="og:description" content="Radios marocaines, stations amazighes et récitations du Coran dans une application Android.">
-  <title>Sawt Maroc FM — Les radios du Maroc en direct</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --green: #0b302b;
-      --deep: #072621;
-      --ink: #132e28;
-      --muted: #546861;
-      --paper: #f4f9f4;
-      --mint: #c9f8b1;
-      --line: #cfdfd2;
-      --display: Georgia, "Times New Roman", serif;
-      --body: system-ui, sans-serif;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DragosNexa — Apps on Google Play</title>
+<meta name="description" content="DragosNexa builds simple, fast mobile apps: Moroccan Radio (Sawt Maroc), Voz México live FM radio, and Limite MEI billing tracker. Download them on Google Play.">
+<meta name="theme-color" content="#0f172a">
+<link rel="canonical" href="./">
 
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--body); }
-    a { color: inherit; }
-    a:focus-visible { outline: 3px solid #258448; outline-offset: 5px; }
-    .dark a:focus-visible { outline-color: var(--mint); }
-    .wrap { width: min(100% - 3rem, 72rem); margin-inline: auto; }
-    .dark { background: var(--green); color: var(--paper); }
-    .skip { position: absolute; top: 1rem; left: 1rem; z-index: 2; padding: .6rem 1rem; background: var(--mint); color: var(--deep); }
-    .skip:not(:focus) { clip-path: inset(50%); }
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="DragosNexa — Apps on Google Play">
+<meta property="og:description" content="Live radio for Morocco and Mexico, and a finance tracker for Brazil's microentrepreneurs. Built by DragosNexa.">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/p-50fuUxPr7nU4R_gLhx-XuP1tATVZWhK4GpqPWtn0e63cvZW5_EpbSTRZrM5H0o7aMnAW4zFSSpRaOB2M8DrQ=s512">
+<meta name="twitter:card" content="summary">
 
-    .topbar {
-      min-height: 5.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem 2rem;
-      border-bottom: 1px solid #ffffff30;
-    }
-    .brand { display: inline-flex; align-items: center; gap: .8rem; font-weight: 750; text-decoration: none; }
-    .brand-mark { display: inline-grid; flex: none; place-items: center; width: 2.35rem; aspect-ratio: 1; border-radius: .7rem; background: var(--mint); }
-    .signal { display: flex; align-items: center; gap: 3px; height: 1rem; }
-    .signal i { width: 2px; height: .48rem; border-radius: 2px; background: var(--deep); }
-    .signal i:nth-child(2), .signal i:nth-child(4) { height: .75rem; }
-    .signal i:nth-child(3) { height: 1rem; }
-    nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
-    nav a { font-size: .875rem; font-weight: 650; text-decoration: none; }
-    nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .22em; }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-    .hero {
-      display: grid;
-      grid-template-columns: 1fr .9fr;
-      align-items: center;
-      gap: clamp(2rem, 6vw, 6rem);
-      padding-block: clamp(3.25rem, 7vw, 6.5rem);
-    }
-    h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; }
-    h1 { font-size: clamp(3.1rem, 6.6vw, 6.3rem); line-height: .99; letter-spacing: -.059em; }
-    .hero p { max-width: 43ch; margin: 1.5rem 0 1.85rem; color: #d2e4d9; font-size: clamp(1.025rem, 1.45vw, 1.15rem); }
-    .play-link {
-      display: inline-flex;
-      min-height: 3.55rem;
-      align-items: center;
-      justify-content: center;
-      gap: .75rem;
-      padding: .7rem 1.15rem;
-      border-radius: .6rem;
-      background: var(--mint);
-      color: var(--deep);
-      font-weight: 750;
-      font-size: .9rem;
-      text-decoration: none;
-    }
-    .play-link:hover { background: #e1ffcf; }
-    .play-mark { width: .9rem; height: 1.05rem; flex: none; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+<style>
+  :root{ --ink:#16161a; --muted:#55554e; --soft:#6f6f67; --bg:#f6f6f3; --line:#ececE4; --dark:#0f172a; --accent:#4f46e5; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding-left:28px;padding-right:28px}
 
-    /* A radio face built with CSS so the landing page needs a single file. */
-    .radio {
-      position: relative;
-      overflow: hidden;
-      width: min(100%, 29rem);
-      aspect-ratio: 1.14;
-      justify-self: end;
-      padding: 7%;
-      border: 1px solid #a0cf96;
-      border-radius: 1.75rem;
-      background: #d3edc9;
-      color: var(--deep);
-      box-shadow: .65rem .8rem 0 #041c18;
-    }
-    .radio-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; font-size: clamp(.65rem, 1.35vw, .85rem); font-weight: 750; }
-    .radio-top span:last-child { color: #315447; }
-    .dial {
-      position: absolute;
-      display: grid;
-      place-items: center;
-      width: 59%;
-      aspect-ratio: 1;
-      left: 9%;
-      bottom: 11%;
-      border: 1px solid #315447;
-      border-radius: 50%;
-      background: repeating-conic-gradient(#315447 0deg 1.25deg, transparent 1.25deg 6deg);
-    }
-    .dial::before {
-      position: absolute;
-      inset: 5%;
-      border: 1px solid #315447;
-      border-radius: 50%;
-      background: #d3edc9;
-      content: "";
-    }
-    .dial-center {
-      position: relative;
-      display: grid;
-      place-items: center;
-      width: 78%;
-      aspect-ratio: 1;
-      border: .35rem solid #153e35;
-      border-radius: 50%;
-      background: #0b302b;
-      color: var(--mint);
-      font: clamp(2.5rem, 7vw, 5.25rem)/1 var(--display);
-      box-shadow: .2rem .3rem 0 #799775;
-    }
-    .dial-center::after {
-      position: absolute;
-      top: 9%;
-      right: 22%;
-      width: 3%;
-      height: 10%;
-      border-radius: .25rem;
-      background: var(--mint);
-      transform: rotate(33deg);
-      content: "";
-    }
-    .speaker {
-      position: absolute;
-      right: 8%;
-      bottom: 18%;
-      width: 17%;
-      height: 44%;
-      background: radial-gradient(circle at center, #315447 1.3px, transparent 1.9px) 0 0 / 8px 8px;
-    }
+  header{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:38px;height:38px;border-radius:10px;background:var(--dark);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+  .brand span{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
+  .topgp{border:1.5px solid #cfcfc8;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600;color:var(--muted);transition:.18s}
+  .topgp:hover{border-color:var(--dark);color:var(--dark)}
 
-    .features { padding-block: clamp(3.1rem, 6vw, 5.25rem); }
-    h2 { font-size: clamp(2.2rem, 4.3vw, 4.05rem); line-height: 1.05; letter-spacing: -.045em; }
-    .feature-list { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 2rem; border-block: 1px solid var(--line); }
-    .feature { padding: 1.55rem 1.55rem 1.65rem; }
-    .feature:first-child { padding-left: 0; }
-    .feature + .feature { border-left: 1px solid var(--line); }
-    .feature h3 { margin: 0 0 .5rem; font-size: 1.09rem; line-height: 1.4; }
-    .feature p { max-width: 33ch; margin: 0; color: var(--muted); font-size: .96rem; }
-    .listening { margin: 1.35rem 0 0; color: var(--muted); font-size: .875rem; }
+  .hero{padding-top:64px;padding-bottom:40px}
+  .pill{display:inline-block;background:#e7e7e0;color:var(--muted);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  h1{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:54px;line-height:1.05;letter-spacing:-.02em;max-width:760px}
+  .sub{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--muted);max-width:620px}
+  .sub b{color:var(--accent);font-weight:600}
 
-    .footer { background: #e6efe7; }
-    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; padding-block: 1.5rem; }
-    .footer p { margin: 0; font-weight: 700; }
-    .footer a { font-size: .875rem; text-decoration: none; }
+  .eyebrow{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a82;margin:16px 0 20px}
+  .apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:transform .18s ease, box-shadow .18s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,23,42,.14)}
+  .card img.icon{width:58px;height:58px;border-radius:15px;margin-bottom:18px;display:block}
+  .card h3{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:20px;line-height:1.25}
+  .meta{display:flex;align-items:center;gap:10px;margin:10px 0 14px;font-size:13px;color:var(--soft);font-weight:500}
+  .chip{background:#f3f3ec;padding:4px 10px;border-radius:999px}
+  .star{color:#e0a300}
+  .desc{margin:0 0 20px;font-size:15px;line-height:1.6;color:var(--muted);flex-grow:1}
+  .cta{background:var(--dark);color:#fff;border-radius:11px;padding:12px 16px;font-size:14px;font-weight:600;text-align:center;transition:background .18s}
+  .cta:hover{background:#000}
+  .priv{margin-top:12px;text-align:center;font-size:13px;font-weight:500;color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+  .priv:hover{color:var(--ink)}
 
-    @media (max-width: 46rem) {
-      .hero { grid-template-columns: 1fr; gap: 2.75rem; }
-      .radio { justify-self: start; width: min(calc(100% - .65rem), 23rem); }
-      .dial-center { font-size: clamp(2.8rem, 10vw, 4.6rem); }
-      .feature-list { grid-template-columns: 1fr; }
-      .feature { padding-inline: 0; }
-      .feature + .feature { border-left: 0; border-top: 1px solid var(--line); }
-    }
-    @media (max-width: 25rem) {
-      .wrap { width: calc(100% - 2rem); }
-      .topbar { flex-wrap: wrap; align-content: center; padding-block: .8rem; }
-      h1 { font-size: clamp(2.45rem, 12vw, 3.1rem); }
-    }
-  </style>
+  footer{margin-top:48px;border-top:1px solid #e7e7e0;padding-top:28px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+  footer .copy{font-size:14px;color:#8a8a82}
+  footer a{font-size:14px;font-weight:600;color:var(--accent)}
+
+  @media (max-width:860px){ .apps{grid-template-columns:1fr} h1{font-size:40px} }
+  @media (max-width:560px){ header{flex-wrap:wrap;gap:12px} .hero{padding-top:48px} }
+</style>
 </head>
 <body>
-  <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="dark" id="accueil">
-    <div class="wrap topbar">
-      <a class="brand" href="#accueil">
-        <span class="brand-mark" aria-hidden="true"><span class="signal"><i></i><i></i><i></i><i></i><i></i></span></span>
-        Sawt Maroc FM
-      </a>
-      <nav aria-label="Navigation principale">
-        <a href="#decouvrir">Découvrir</a>
-        <a href="https://play.google.com/store/apps/details?id=com.dragos.radiomarocrn&amp;hl=fr">Google Play</a>
-      </nav>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">D</div>
+      <span>DragosNexa</span>
     </div>
+    <a class="topgp" href="https://play.google.com/store/apps/dev?id=9212736543952445928">View on Google&nbsp;Play</a>
   </header>
 
-  <main id="contenu" tabindex="-1">
-    <section class="dark" aria-labelledby="titre">
-      <div class="wrap hero">
-        <div>
-          <h1 id="titre">Les radios du Maroc, où que vous soyez.</h1>
-          <p>Écoutez les radios marocaines et amazighes en direct et retrouvez des récitations du Coran avec Sawt Maroc FM sur Android.</p>
-          <a class="play-link" href="https://play.google.com/store/apps/details?id=com.dragos.radiomarocrn&amp;hl=fr">
-            <span class="play-mark" aria-hidden="true"></span>Télécharger sur Google Play
-          </a>
-        </div>
-        <div class="radio" aria-hidden="true">
-          <div class="radio-top"><span>Sawt Maroc</span><span lang="ar" dir="rtl">صوت المغرب</span></div>
-          <div class="dial"><div class="dial-center">FM</div></div>
-          <div class="speaker"></div>
-        </div>
-      </div>
-    </section>
+  <section class="hero">
+    <div class="pill">3 apps on Google Play</div>
+    <h1>Apps that bring your world a little closer.</h1>
+    <p class="sub">Live radio for Morocco and Mexico, and a finance tracker for Brazil's microentrepreneurs — simple, fast, and built with care by <b>DragosNexa</b>.</p>
+  </section>
 
-    <section class="wrap features" id="decouvrir" aria-labelledby="titre-decouvrir">
-      <h2 id="titre-decouvrir">À l’écoute du Maroc</h2>
-      <div class="feature-list">
-        <div class="feature">
-          <h3>Radios marocaines</h3>
-          <p>Retrouvez les stations marocaines en direct, au Maroc comme à l’étranger.</p>
-        </div>
-        <div class="feature">
-          <h3>Stations amazighes</h3>
-          <p>Découvrez les stations et les programmes de la culture amazighe.</p>
-        </div>
-        <div class="feature">
-          <h3>Récitations du Coran</h3>
-          <p>Écoutez des récitations enregistrées ou suivez la diffusion coranique en direct.</p>
-        </div>
-      </div>
-      <p class="listening">Application disponible en arabe, en français et en anglais. Connexion Internet requise pour l’écoute en direct.</p>
-    </section>
-  </main>
+  <section>
+    <h2 class="eyebrow">The apps</h2>
+    <div class="apps">
 
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <p>Sawt Maroc FM</p>
-      <a href="https://sites.google.com/view/sawt-privacy-policy/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9">Politique de confidentialité</a>
+      <article class="card">
+        <img class="icon" src="https://play-lh.googleusercontent.com/p-50fuUxPr7nU4R_gLhx-XuP1tATVZWhK4GpqPWtn0e63cvZW5_EpbSTRZrM5H0o7aMnAW4zFSSpRaOB2M8DrQ=s128" alt="Moroccan Radio — Sawt Maroc app icon" width="58" height="58" loading="lazy">
+        <h3>Moroccan Radio — Sawt Maroc</h3>
+        <div class="meta">
+          <span class="chip">Music &amp; Audio</span>
+          <span><span class="star">&#9733;</span> 4.8</span>
+        </div>
+        <p class="desc">Moroccan and Amazigh radio stations, plus Quran recitations and live audio — all in one clean player.</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.dragos.radiomarocrn">Get it on Google Play</a>
+        <a class="priv" href="https://sites.google.com/view/sawt-privacy-policy/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9">Privacy policy</a>
+      </article>
+
+      <article class="card">
+        <img class="icon" src="https://play-lh.googleusercontent.com/ZKKETXHkv5N0ZjN8HamUjbgDkXFR2cB1V31MtTjVYKSSFsPyZ9S4Ms7eYso3YIghtp5nBMAPvbPDCLYh3Dt1=s128" alt="Voz México — Live FM Radio MX app icon" width="58" height="58" loading="lazy">
+        <h3>Voz México — Live FM Radio MX</h3>
+        <div class="meta">
+          <span class="chip">Music &amp; Audio</span>
+          <span>1,500+ stations</span>
+        </div>
+        <p class="desc">Over 1,500 live Mexican FM and AM stations — music, regional, news and sports — with favorites and recording.</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.dragos.radiomexico">Get it on Google Play</a>
+        <a class="priv" href="https://sites.google.com/view/privacy-policy-voz-mexico/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9">Privacy policy</a>
+      </article>
+
+      <article class="card">
+        <img class="icon" src="https://play-lh.googleusercontent.com/vjL-DkpXaj8ZHQw9fH9nezZDJaxVOWqNYT8mR8zFonJh5s1dyaTWJoIVMamtvuEudRNrwF_NoQ4VZW7UopUUDw=s128" alt="Limite MEI — Faturamento e DAS app icon" width="58" height="58" loading="lazy">
+        <h3>Limite MEI — Faturamento e DAS</h3>
+        <div class="meta">
+          <span class="chip">Finance</span>
+          <span>Offline</span>
+        </div>
+        <p class="desc">Track yearly MEI revenue against the limit, get DAS due-date reminders, and export monthly reports as PDF.</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.dragos.limitemei">Get it on Google Play</a>
+        <a class="priv" href="https://sites.google.com/view/privacy-policy-brazil/">Privacy policy</a>
+      </article>
+
     </div>
+  </section>
+
+  <footer>
+    <span class="copy">© 2026 DragosNexa. All rights reserved.</span>
+    <a href="https://play.google.com/store/apps/dev?id=9212736543952445928">All apps on Google Play →</a>
   </footer>
+</div>
+
 </body>
 </html>
