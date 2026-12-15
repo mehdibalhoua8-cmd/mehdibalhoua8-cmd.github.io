@@ -1,5 +1,3 @@
-google.com, pub-7139867582115481, DIRECT, f08c47fec0942fa0
-
 
 ignitemediatech.com, pub_11115, RESELLER
 insticator.com, cadff748-965f-4393-a76e-a8f902512bad, RESELLER, b3511ffcafb23a32
