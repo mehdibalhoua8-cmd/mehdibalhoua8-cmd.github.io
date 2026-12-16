@@ -1,4 +1,4 @@
-google.com, pub-7139867582115481, DIRECT, f08c47fec0942fa0
+google.com, pub-8094513917302156, DIRECT, f08c47fec0942fa0
 
 bold-win.com, 1189, RESELLER, 71746737d0bab951
 bold-win.com, 1013, RESELLER, 71746737d0bab951
