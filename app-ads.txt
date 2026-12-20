@@ -1,4 +1,5 @@
 google.com, pub-8094513917302156, DIRECT, f08c47fec0942fa0
+facebook.com, 3040559929643358, RESELLER, c3e20eee3f780d68
 
 start.io, 199311876, DIRECT
 pubnative.net, 1007349, RESELLER, d641df8625486a7b
